@@ -1,0 +1,40 @@
+
+
+<html>
+    <head>
+        <title>Wordle</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale =0, user-scalable=no"> 
+
+        <link rel="stylesheet" href="wordle.css">
+        <script src="wordle.js"></script>
+    </head>   
+
+    <body>
+        <h1 id="title">Wordle</h1>
+        <hr>
+        <br>
+
+        <div id="board"> 
+        </div>
+
+        <br>
+        <h1 id="answer"></h1>
+
+        <!-- win/lose pop up-->
+        
+        <div id="game-modal" class="modal" hidden>
+            <div class="modal-content">
+                <h2 id="modal-title"></h2>
+
+                <p id="modal-message"></p>
+
+                <button
+                    id="restart-button"
+                    onclick="restartGame()">
+                    Play Again
+                </button>
+            </div>
+        </div>
+    </body>
+</html>
